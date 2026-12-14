@@ -16,7 +16,7 @@ public class ShooterConstants {
     public static final double Shoot_StatorCurrentLimit = 120;
     public static final double Shoot_SupplyCurrentLimit = 100;
 
-    public static final double Shoot_kS = 0.13515;
+    public static final double Shoot_kS = 0.135152;
     public static final double Shoot_kV = 0.1163;
     public static final double Shoot_kA = 0.010804;
     public static final double Shoot_kP = 0.069845;
